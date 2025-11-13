@@ -1,0 +1,14 @@
+*.elf
+*.bin
+*.hex
+*.o
+*.d
+*.map
+*.launch
+*.ioc
+Debug/
+Release/
+.settings/
+.metadata/
+*.swp
+*.tmp
